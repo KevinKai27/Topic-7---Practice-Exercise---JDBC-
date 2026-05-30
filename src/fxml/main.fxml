@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" style="-fx-padding: 20;"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.studentapp.Controller">
+
+    <HBox spacing="10">
+        <Label text="Name:"/>
+        <TextField fx:id="txtName" promptText="Enter name"/>
+        <Label text="Course:"/>
+        <TextField fx:id="txtCourse" promptText="Enter course"/>
+        <Label text="Year Level:"/>
+        <ChoiceBox fx:id="cbYear"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Button text="Add" onAction="#addStudent"/>
+        <Button text="Update" onAction="#updateStudent"/>
+        <Button text="Delete" onAction="#deleteStudent"/>
+        <Button text="Clear" onAction="#clearFields"/>
+    </HBox>
+
+    <TableView fx:id="table">
+        <columns>
+            <TableColumn fx:id="colId" text="ID"/>
+            <TableColumn fx:id="colName" text="Name"/>
+            <TableColumn fx:id="colCourse" text="Course"/>
+            <TableColumn fx:id="colYear" text="Year Level"/>
+        </columns>
+    </TableView>
+
+</VBox>
